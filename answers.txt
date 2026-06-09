@@ -1,0 +1,62 @@
+Part 5 Answers
+
+1. What is the slope?
+Answer:
+The slope values are:
+Study_Hours = 3.45487968
+Attendance = 1.34491979
+Assignments = -2.40274064
+
+2. What is the intercept?
+Answer:
+-48.100601604278054
+
+3. What do they mean?
+Answer:
+The coefficients indicate how much the marks are expected to change when a feature increases by one unit while keeping the other features constant. The intercept represents the model's baseline prediction when all feature values are zero.
+
+4. Which student had the highest prediction error?
+Answer:
+The student with Actual Marks = 35 had the highest prediction error.
+
+Prediction Error = 3.756016
+
+
+5. What is MAE?
+
+Answer:
+Mean Absolute Error (MAE) measures the average difference between the actual values and predicted values. A lower MAE indicates better prediction accuracy.
+
+6. What is R² Score?
+
+Answer:
+R² Score measures how well the model explains the variation in the target variable. Its value ranges from 0 to 1, where values closer to 1 indicate a better model.
+
+7. Is your model performing well?
+
+Answer:
+Yes. The model is performing very well because the MAE is very low (1.345) and the R² Score is very high (0.993), which indicates highly accurate predictions.
+ 1. What is Machine Learning?
+
+Machine Learning is a branch of Artificial Intelligence that enables computers to learn from data and make predictions without being explicitly programmed. It identifies patterns in data and improves performance over time. Machine Learning is used in recommendation systems, fraud detection, image recognition, and many other applications.
+
+2. What is Linear Regression?
+
+Linear Regression is a machine learning algorithm used to predict numerical values. It finds the relationship between input features and the target variable using a straight-line equation. It is commonly used for forecasting and prediction tasks.
+
+3. What are Features?
+
+Features are the input variables used by a machine learning model to make predictions. They provide information that helps the model learn patterns. In this assignment, Study_Hours, Attendance, and Assignments are the features.
+
+4. What are Labels?
+
+Labels are the output values that a machine learning model tries to predict. They represent the target variable in a dataset. In this assignment, Marks is the label because it is the value being predicted.
+
+5. What is the difference between Training Data and Testing Data?
+
+Training data is used to teach the machine learning model and help it learn patterns. Testing data is used to evaluate how well the model performs on unseen data. Splitting data into training and testing sets helps measure model accuracy.
+
+6. Where is Machine Learning used in real life?
+
+Machine Learning is used in many real-world applications such as online recommendations, healthcare diagnosis, self-driving cars, speech recognition, spam filtering, and financial forecasting. It helps automate tasks and improve decision-making using data.
+

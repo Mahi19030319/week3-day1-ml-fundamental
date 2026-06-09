@@ -1,0 +1,31 @@
+1. Data Collection
+
+Data collection is the process of gathering information that will be used to train a machine learning model. The quality of the data directly affects the model's performance. In this assignment, the student performance dataset contains study hours, attendance, assignments, and marks. This data serves as the foundation for building the predictive model.
+
+2. Data Cleaning
+
+Data cleaning involves identifying and correcting errors in the dataset. Missing values, duplicate records, and incorrect formats are handled during this step. Clean data helps improve model accuracy and reliability. In this dataset, the data is already clean and ready for analysis.
+
+3. Feature Selection
+
+Feature selection is the process of choosing the most relevant input variables for prediction. Features should have a meaningful relationship with the target variable. In this assignment, Study_Hours, Attendance, and Assignments are selected as features because they influence student marks.
+
+4. Train-Test Split
+
+The dataset is divided into training and testing sets. The training set is used to teach the model, while the testing set is used to evaluate its performance. This helps measure how well the model can make predictions on unseen data.
+
+5. Model Training
+
+During model training, the algorithm learns patterns and relationships from the training data. Linear Regression is used in this assignment to understand how study hours, attendance, and assignments affect marks. The model calculates coefficients and an intercept.
+
+6. Testing
+
+Testing is performed using data that was not used during training. The model predicts values for the test set and these predictions are compared with actual values. This step helps determine the model's effectiveness.
+
+7. Evaluation
+
+Model evaluation measures prediction accuracy using performance metrics. Metrics such as Mean Absolute Error (MAE) and R² Score are commonly used. A lower MAE and a higher R² value generally indicate better performance.
+
+8. Prediction
+
+After evaluation, the trained model can predict outcomes for new data. By providing new values for study hours, attendance, and assignments, the model estimates the expected marks. This demonstrates the practical use of machine learning.
